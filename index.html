@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>인천 중구 심야약국·일요일 병원·마트 휴무일·아이 나들이 생활정보 | 인천 중구생활정보</title>
-<meta name="description" content="인천 중구 심야약국·야간 약국 40곳, 일·공휴일도 여는 병원 47곳, 대형마트 휴무일, 아이 나들이 660곳을 한 장에. 병의원·약국 252곳, 마트·편의·전통시장 392곳, 운동·체육 221곳, 놀이터·키즈 267곳, 중구청에서 차로 3시간 안 아이 나들이 660곳, 축제·공연·전시 10건, 12월 할인 56개 브랜드( 245개 지점)를 2026년 12월 14일 기준 공개 자료로 정리했습니다.">
+<meta name="description" content="인천 중구 심야약국·야간 약국 40곳, 일·공휴일도 여는 병원 47곳, 대형마트 휴무일, 아이 나들이 660곳을 한 장에. 병의원·약국 252곳, 마트·편의·전통시장 392곳, 운동·체육 221곳, 놀이터·키즈 267곳, 중구청에서 차로 3시간 안 아이 나들이 660곳, 축제·공연·전시 10건, 1월 할인 56개 브랜드( 245개 지점)를 2026년 12월 14일 기준 공개 자료로 정리했습니다.">
 <meta name="keywords" content="인천 중구, 인천 중구 생활정보, 제물포구, 영종구, 차이나타운, 월미도, 개항장, 신포국제시장, 인천종합어시장, 을왕리해수욕장, 영종도, 인천공항, 월미바다열차, 자유공원, 인천 중구 병원, 야간병원, 소아과, 아이랑 갈만한곳, 마트 휴무일, 인천 축제, 시내버스 노선">
 <meta name="theme-color" content="#f5f6f2">
 <meta property="og:type" content="website">
@@ -1953,8 +1953,8 @@ const DEAL_AREA = '인천 중구';   /* 여러 지점 브랜드의 지도 전체
 const ALL = PLACES.concat(KIDS, PARKS);
 /* 이번 달 — 월 칩·그룹은 이번 달 이후만 세운다(지난 45개월 칩이 늘어서지 않게) */
 const CUR_YM = (() => {
-  const d = new Date();
-  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  const n = new Date(Date.now() + 9 * 3600e3);
+  return n.getUTCFullYear() + '-' + String(n.getUTCMonth() + 1).padStart(2, '0');
 })();
 const MONTHS = (() => {
   const set = new Set((DATA.meta.months || []).filter(m => /^\d{4}-\d{2}$/.test(m) && m >= CUR_YM));
